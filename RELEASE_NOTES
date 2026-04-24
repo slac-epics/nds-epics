@@ -4,5 +4,9 @@
 #  From: https://github.com/pheest/nds3_epics
 #--------------------------------------------------------------
 
+R3.1.0-0.0.2  Apr 24, 2026  A. Le (anle)
+    Update ASYN dependency, switch build target from rhel7 to rhel9
+    Remove rhel9 from cross compiler target archs
+
 R3.1.0-0.0.1  May 6, 2024  M. Dunning (mdunning)
     Modify for SLAC workflow.  Tested with ADQ14 PCIe digitizer.
